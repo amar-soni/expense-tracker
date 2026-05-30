@@ -1,4 +1,4 @@
-const API_URL = "https://expense-tracker-2c0x.onrender.com";
+const API_URL = "https://expense-tracker-2c0x.onrender.com/Expenses";
 
 async function fetchExpenses() {
   const response = await fetch(API_URL);
